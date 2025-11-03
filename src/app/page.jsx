@@ -11,7 +11,6 @@ export default function Page() {
   const [blogs, setBlogs] = useState([]);
 
   useEffect(() => {
-    // Fetch data whenever limit changes
     const fetchData = async () => {
       const res = await fetch(`https://dummyjson.com/products?limit=${limit}`, {
         cache: "no-store",
